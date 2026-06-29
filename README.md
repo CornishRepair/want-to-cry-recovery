@@ -93,3 +93,13 @@ systems patched. Recovered files should be verified by opening them.
 ## License
 
 MIT
+
+## Note this has been created by Claude (Opus 4.8). 
+My files were encrypted and I discovered that it was only the first chunk of the file.
+I found an original non encrypted file and copied the 'header' and pasted it using HxD.
+It worked! I had the file back. After this I spent numerous weeks using Claude to
+help make python scripts to recover as many files as I could from my 100k files. 
+All personal family photos.  Had some backups but not everything. 
+Once I finished I utilised Claude to create this tool using the python scripts.
+I'm not confident coding but have experience with SQL, C# and VB so I could 'follow'
+what was going on but most as gone beyond my knowledge. Basically it works.
